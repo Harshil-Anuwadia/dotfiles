@@ -2,7 +2,7 @@
 
 Look, this repository is for my personal use. If you want to copy it and feel like a real developer, go ahead. I only created this because I was completely tired of copy-pasting config files like a prehistoric script-kiddie every time I got a new machine.
 
-## How to Install (If you can handle it)
+## How to Install
 
 Run this. It attempts to back up your existing mess before installing ours.
 
