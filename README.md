@@ -1,23 +1,23 @@
 # Harshil's Vim & Tmux Configs
 
-This repository is for my personal use. If you want to try it, go ahead. I built this because I was tired of copying and pasting config files like a caveman every time I set up a terminal.
+Look, this repository is for my personal use. If you want to copy it and feel like a real developer, go ahead. I only created this because I was completely tired of copy-pasting config files like a prehistoric script-kiddie every time I got a new machine.
 
-## Install
+## How to Install (If you can handle it)
 
-Run the script and hope it doesn't break your setup. It does back it up first, though.
+Run this. It attempts to back up your existing mess before installing ours.
 
 ```bash
 ./install.sh
 ```
 
-## Hotkeys
+## Hotkeys for the Forgetful
 
-If you don't know these, you shouldn't be using this.
+If you don't already know these by heart, you probably shouldn't be using a terminal:
 
-* `Space` + `h` - Clear highlights
-* `Space` + `l` - Toggle invisible characters
-* `Space` + `r` - Rename word under cursor globally
-* `Space` + `t` - Cycle built-in themes (saves choice)
-* `Alt` + `j`/`k` - Move lines up/down
-* `Ctrl` + `Arrows` - Switch tmux panes (no prefix)
-* `Ctrl-a` + `|` or `-` - Split tmux windows
+* `Space` + `h` - Clear annoying search highlights
+* `Space` + `l` - Reveal hidden tab/space characters
+* `Space` + `r` - Globally rename whatever word your cursor is sitting on
+* `Space` + `t` - Cycle through 18 built-in themes (saves your choice automatically)
+* `Alt` + `j`/`k` - Shove lines up/down visually
+* `Ctrl` + `Arrows` - Switch tmux panes without touching the prefix key
+* `Ctrl-a` + `|` or `-` - Split tmux windows into panes
