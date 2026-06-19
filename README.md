@@ -1,29 +1,23 @@
 # Harshil's Vim & Tmux Configs
 
-Minimalist terminal setups for people who actually want to get work done, not look at bloated plugins.
+This repository is for my personal use. If you want to try it, go ahead. I built this because I was tired of copying and pasting config files like a caveman every time I set up a terminal.
 
-## Installation
+## Install
 
-Run this script. It backs up your old configs and links these:
+Run the script and hope it doesn't break your setup. It does back it up first, though.
 
 ```bash
-cd dotfiles
 ./install.sh
 ```
 
-## Shortcuts
+## Hotkeys
 
-If you forget these, read the source files.
+If you don't know these, you shouldn't be using this.
 
-### Vim (`Space` is leader)
-* `Space` + `h` - Clear search highlight.
-* `Space` + `l` - Toggle invisible tab/space characters.
-* `Space` + `r` - Replace the word under cursor globally in the file.
-* `Space` + `t` - Cycle through 18 built-in themes (saves automatically).
-* `Alt` + `j`/`k` - Move lines up/down visually.
-
-### Tmux (`Ctrl-a` is prefix)
-* `|` and `-` - Split panes.
-* `Ctrl` + `Arrow keys` - Move between panes (no prefix needed).
-* `r` - Reload config.
-* Mouse support is on. Scroll wheel works.
+* `Space` + `h` - Clear highlights
+* `Space` + `l` - Toggle invisible characters
+* `Space` + `r` - Rename word under cursor globally
+* `Space` + `t` - Cycle built-in themes (saves choice)
+* `Alt` + `j`/`k` - Move lines up/down
+* `Ctrl` + `Arrows` - Switch tmux panes (no prefix)
+* `Ctrl-a` + `|` or `-` - Split tmux windows
