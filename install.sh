@@ -6,10 +6,10 @@ mkdir -p "$HOME/.dotfiles_backup"
 [ -f "$HOME/.vimrc" ] && mv "$HOME/.vimrc" "$HOME/.dotfiles_backup/.vimrc.bak"
 [ -f "$HOME/.tmux.conf" ] && mv "$HOME/.tmux.conf" "$HOME/.dotfiles_backup/.tmux.conf.bak"
 
-# Link
+# Copy files instead of symlinking so they persist if the dotfiles folder is removed
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-ln -sf "$SCRIPT_DIR/vimrc" "$HOME/.vimrc"
-ln -sf "$SCRIPT_DIR/tmux.conf" "$HOME/.tmux.conf"
+cp -f "$SCRIPT_DIR/vimrc" "$HOME/.vimrc"
+cp -f "$SCRIPT_DIR/tmux.conf" "$HOME/.tmux.conf"
 
 # Directories
 mkdir -p "$HOME/.vim/undo"
